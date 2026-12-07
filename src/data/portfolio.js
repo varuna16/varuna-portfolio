@@ -10,8 +10,8 @@ export const PROFILE = {
   timezone: 'Asia/Kolkata',
   availability: 'OPEN TO DATA ANALYST ROLES',
   workMode: 'BANGALORE, INDIA',
-  // Drop a photo into /public/portrait.jpg and set portraitUrl: '/portrait.jpg' anytime
-  portraitUrl: '/varuna.jpg',
+  // Drop a photo into /public/portrait.jpg and set portraitUrl: `${import.meta.env.BASE_URL}portrait.jpg`
+  portraitUrl: `${import.meta.env.BASE_URL}varuna.jpg`,
   objective:
     'Aspiring Data Analyst with foundational knowledge of SQL, Microsoft Excel, Power BI, and Python. Skilled in data handling, problem-solving, and analytical thinking — turning raw datasets into meaningful insights and data-driven decisions.',
   cgpa: '9.2 CGPA',
